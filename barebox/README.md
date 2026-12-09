@@ -14,21 +14,23 @@ through lore as part of the review.
 
 ## Installation
 
-For Claude Code users, run the setup script to install the barebox skill and
-slash commands:
+Run the setup script from the root of this repository to install the barebox
+skill and slash commands:
 
 ```bash
-./scripts/barebox-setup.sh
+./setup.sh <agent> barebox
 ```
 
 This installs:
-- **Barebox skill** (`~/.config/opencode/skills/barebox/SKILL.md`) - Automatically loads
-  barebox-specific context when working in barebox trees
-- **Slash commands** (`~/.config/opencode/commands/`) - Quick access to common operations:
+- **Barebox skill** - Automatically loads barebox-specific context when working
+  in barebox trees
+- **Slash commands** - Quick access to common operations:
   - `/breview` - Review a single commit for regressions
   - `/bseries` - Review an entire patch series (git range) commit-by-commit
+  - `/borcreview` - Deep dive regression analysis using the ORC agent
   - `/bdebug` - Debug barebox crashes and warnings
   - `/bverify` - Verify findings against false positive patterns
+  - `/bcocci` - Write and run Coccinelle semantic patches
 
 The skill and commands reference the prompts directory where you cloned this
 repository, so don't move it after installation.

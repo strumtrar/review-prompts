@@ -25,6 +25,7 @@ executed with `-h|--help` option.
 | nfs-utils | `/nfs-utils-review` | `/nfs-utils-debug` | `/nfs-utils-verify` |
 | pahole | `/pahole-review` | `/pahole-debug` | `/pahole-verify` |
 | U-Boot | `/ureview` | `-` | `/uverify` |
+| barebox | `/breview` | `/bdebug` | `/bverify` |
 
 ## Project Documentation
 
@@ -34,6 +35,7 @@ executed with `-h|--help` option.
 * [nfs-utils Review Prompts](nfs-utils/README.md) - nfs-utils specific patterns and protocols
 * [pahole Review Prompts](pahole/README.md) - pahole specific patterns and protocols
 * [U-Boot Review Prompts](uboot/README.md) - U-Boot specific patterns and protocols
+* [barebox Review Prompts](barebox/README.md) - barebox specific patterns and protocols
 
 ## How It Works
 
@@ -49,6 +51,7 @@ The skills detect your working directory and load appropriate context:
 - In an nfs-utils tree: nfs-utils skill loads automatically
 - In a pahole tree: pahole skill loads automatically
 - In a U-Boot tree: U-Boot skill loads automatically
+- In a barebox tree: barebox skill loads automatically
 
 ## Structure
 
@@ -89,6 +92,12 @@ review-prompts/
 ├── uboot/                    # U-Boot prompts
 │   ├── skills/               # Skill template
 │   ├── slash-commands/       # /ureview, /useries, /uverify
+│   └── *.md                  # Protocol files
+│
+├── barebox/                  # barebox prompts
+│   ├── skills/               # Skill template
+│   ├── slash-commands/       # /breview, /bseries, /bdebug, /bverify, ...
+│   ├── subsystem/            # Subsystem files
 │   └── *.md                  # Protocol files
 │
 └── README.md                  # This file
